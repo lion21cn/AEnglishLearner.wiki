@@ -1,0 +1,86 @@
+mediawiki的基本编辑方法
+
+http://meta.wikimedia.org/wiki/Help:Editing
+
+http://meta.wikimedia.org/wiki/Help:Wikitext_examples
+
+ 
+
+ 
+
+举例：
+
+== Heading Example ==
+=== SubHeading 1 ===
+==== List Example ====
+* List 1
+* List 2
+* List 3
+** List 3.1
+** List 3.2
+*** List 3.2.1
+*** List 3.2.2
+==== Number List Example ====
+# Number 1
+# Number 2
+# Number 3
+## Number 3.1
+### Number 3.1.1
+==== Indent Example ====
+No Indent!
+: Indent 1
+:: Indent 2
+::: Indent 3
+==== List ====
+;Item 1 : Description 1
+;Item 2 : Description 2
+;Item 3 : Description 3
+=== SubHeading 2 ===
+==== Link Example ====
+*[[Link 1]]
+*[[Link 2]]
+*[[首页]]
+*[[#Link|页面锚点]]
+*[http://www.google.com Google]
+*[mailto:someone@example.com mailto]
+*[[media:test.txt]]
+
+==== Font Example ====
+*''斜体
+*'''黑体
+*'''''斜体加黑体
+*''''左右各一个单引号''''
+
+=== SubHeading 3 ===
+==== 用线分割文本 ====
+This is the first line.
+----
+This is the second line.
+==== Text Example ====
+<pre>
+abcdefg [[main]]
+haha
+haha
+</pre>
+==== HTML Example ====
+<center>Center Align</center>
+==== Table Example ====
+{| class="wikitable" border="1"
+|-
+! header 1
+! header 2
+! header 3
+|-
+| row 1, cell 1
+| row 1, cell 2
+| row 1, cell 3
+|-
+| row 2, cell 1
+| row 2, cell 2
+| row 2, cell 3
+|}
+--------------------- 
+作者：冬冬 
+来源：CSDN 
+原文：https://blog.csdn.net/gtuu0123/article/details/4287389 
+版权声明：本文为博主原创文章，转载请附上博文链接！
